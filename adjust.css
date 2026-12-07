@@ -5,3 +5,8 @@
 .hero .hero-grid{
     margin-top: 5px;
 }
+
+.btn-primary:hover {
+     color: rgb(255, 255, 255);
+    /* background-color: rgb(89, 177, 228); */
+    }
