@@ -51,9 +51,9 @@
       border: 0; border-radius: 999px; padding: 14px 22px; font-weight: 800;
       transition: transform .2s, box-shadow .2s, background .2s; cursor: pointer;
     }
-    .btn:hover { transform: translateY(-2px); }
+    .btn:hover { transform: translateY(-2px); color: white;}
     .btn-primary { color: #fff; background: var(--blue); box-shadow: 0 10px 24px rgba(21,152,197,.25); }
-    .btn-primary:hover { background: var(--blue-dark); }
+    .btn-primary:hover { background: var(--blue-dark); color: white;}
     .btn-dark { color: #fff; background: var(--navy); }
     .btn-outline { color: var(--text); border: 1px solid var(--line); background: var(--surface); }
     .btn-small { padding: 10px 16px; font-size: .9rem; }
@@ -69,8 +69,8 @@
     }
     .brand-name { font-size: 1.02rem; }
     .brand-name span { display: block; color: var(--text); font-size: .77rem; letter-spacing: .12em; margin-top: 5px; }
-    .nav-links { display: flex; align-items: center; gap: 26px; color: #344958; font-size: .9rem; font-weight: 700; }
-    .nav-links a:hover { color: var(--blue-dark); }
+    .nav-links { display: flex; align-items: center; gap: 26px; color: #94a1aa; font-size: .9rem; font-weight: 700; }
+    .nav-links a:hover { color: var(--white); }
     .nav-toggle { display: none; border: 0; background: transparent; font-size: 1.6rem; color: var(--text); }
     .hero { position: relative; overflow: hidden; background: var(--hero-bg); padding: 78px 0 84px; }
     .hero::before, .hero::after { content: ""; position: absolute; border-radius: 50%; pointer-events: none; }
